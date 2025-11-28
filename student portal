@@ -1,0 +1,28 @@
+!DOCTYPE html>
+<html>
+<head>
+    <title>Git Version Control – KL University Student Portal</title>
+    <style>
+        body { font-family: Arial; padding: 20px; }
+        pre { background: #f4f4f4; padding: 10px; border-left: 4px solid #333; }
+    </style>
+</head>
+<body>
+
+<h2>Version Control for KL University Student Portal</h2>
+
+<h3>1. Initialize Git Repository</h3>
+<pre>
+git init
+</pre>
+
+<h3>2. Add Project Files</h3>
+<pre>
+git add index.html style.css
+</pre>
+
+<h3>3. Make Three Meaningful Commits</h3>
+
+<p><b>Commit 1 – Added basic HTML structure</b></p>
+<pre>
+git commit -m "Initial commit: added basic HTML layout for student portal homepage"
